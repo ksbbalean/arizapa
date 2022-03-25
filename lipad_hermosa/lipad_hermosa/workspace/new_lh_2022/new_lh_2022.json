@@ -1,0 +1,137 @@
+{
+ "category": "Domains",
+ "charts": [],
+ "creation": "2021-12-20 11:49:01.460180",
+ "developer_mode_only": 0,
+ "disable_user_customization": 1,
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "extends_another_page": 0,
+ "hide_custom": 1,
+ "icon": "lipad",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "label": "New LH 2022",
+ "links": [
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "LH Report",
+   "link_to": "New LH Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "LH Report Per Brgy",
+   "link_to": "Report per Brgy",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Image Captured Report",
+   "link_to": "Image Captured",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  },
+  {
+   "hidden": 0,
+   "is_query_report": 1,
+   "label": "Show up Report",
+   "link_to": "Show up Report",
+   "link_type": "Report",
+   "onboard": 0,
+   "type": "Link"
+  }
+ ],
+ "modified": "2022-03-23 11:52:56.000540",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "New LH 2022",
+ "onboarding": "Lipad Hermosa v2",
+ "owner": "Administrator",
+ "pin_to_bottom": 0,
+ "pin_to_top": 0,
+ "shortcuts": [
+  {
+   "doc_view": "",
+   "label": "Lead Coordinator",
+   "link_to": "Lead Coordinator",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "Coordinator",
+   "link_to": "Coordinator 2022",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "Leader",
+   "link_to": "Leader 2022",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "Member",
+   "link_to": "Member 2022",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "Name of All Supporter",
+   "link_to": "Hermosa Support 2022",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "Balikatan",
+   "link_to": "Balikatan",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "Dashboard",
+   "link_to": "LH Summary",
+   "type": "Dashboard"
+  },
+  {
+   "doc_view": "",
+   "label": "Master List Comelec",
+   "link_to": "CVL 2022 Voters",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "Laptop Inventory",
+   "link_to": "LH Items",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "Show-up Tool Member",
+   "link_to": "Show up",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "Show-up Count Tool ",
+   "link_to": "Leader Lookup",
+   "type": "DocType"
+  },
+  {
+   "doc_view": "",
+   "label": "Show-up Tool Leader",
+   "link_to": "Show up Tool Leader",
+   "type": "DocType"
+  }
+ ],
+ "shortcuts_label": "Hermosa 2022 Campaign"
+}

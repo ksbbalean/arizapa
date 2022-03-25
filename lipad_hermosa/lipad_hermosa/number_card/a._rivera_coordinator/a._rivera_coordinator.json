@@ -1,0 +1,23 @@
+{
+ "aggregate_function_based_on": "",
+ "creation": "2022-02-10 13:56:17.764076",
+ "docstatus": 0,
+ "doctype": "Number Card",
+ "document_type": "Coordinator 2022",
+ "dynamic_filters_json": "[]",
+ "filters_json": "[[\"Coordinator 2022\",\"lead_coordinator\",\"=\",\"LH-LDC-2022-8344\",false]]",
+ "function": "Count",
+ "idx": 0,
+ "is_public": 0,
+ "is_standard": 1,
+ "label": "A. Rivera Coordinator",
+ "modified": "2022-02-10 14:00:55.904033",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "A. Rivera Coordinator",
+ "owner": "Administrator",
+ "report_function": "Sum",
+ "show_percentage_stats": 0,
+ "stats_time_interval": "Daily",
+ "type": "Document Type"
+}

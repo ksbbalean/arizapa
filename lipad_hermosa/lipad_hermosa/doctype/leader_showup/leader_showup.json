@@ -1,0 +1,61 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{full_name}",
+ "creation": "2022-03-19 00:02:15.100875",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "support_link",
+  "coordinator",
+  "full_name",
+  "image_captured",
+  "listed"
+ ],
+ "fields": [
+  {
+   "fieldname": "support_link",
+   "fieldtype": "Link",
+   "label": "Support Link",
+   "options": "Hermosa Support 2022"
+  },
+  {
+   "fetch_from": "support_link.full_name",
+   "fetch_if_empty": 1,
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Full Name"
+  },
+  {
+   "fieldname": "image_captured",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Image Captured"
+  },
+  {
+   "fieldname": "listed",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Listed"
+  },
+  {
+   "fieldname": "coordinator",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Coordinator"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2022-03-19 10:53:55.010249",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "Leader Showup",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

@@ -1,0 +1,61 @@
+{
+ "actions": [],
+ "autoname": "field:household_head",
+ "creation": "2021-08-16 12:15:52.895610",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "household_head",
+  "hh_number",
+  "barangay"
+ ],
+ "fields": [
+  {
+   "fieldname": "household_head",
+   "fieldtype": "Data",
+   "label": "HOUSEHOLD HEAD",
+   "unique": 1
+  },
+  {
+   "fieldname": "hh_number",
+   "fieldtype": "Data",
+   "label": "HH Number"
+  },
+  {
+   "fieldname": "barangay",
+   "fieldtype": "Data",
+   "label": "Barangay"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "group": "FAMILY TREE",
+   "link_doctype": "Hermosa DB",
+   "link_fieldname": "hh_head"
+  }
+ ],
+ "modified": "2022-01-24 00:15:17.310639",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "HEAD",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

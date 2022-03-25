@@ -1,0 +1,8 @@
+# Copyright (c) 2022, Anthony Emmanuel and Contributors
+# See license.txt
+
+# import frappe
+import unittest
+
+class TestCVL2022(unittest.TestCase):
+	pass

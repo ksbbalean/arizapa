@@ -1,0 +1,409 @@
+{
+ "actions": [],
+ "autoname": "format:{full_name} {prcnt}",
+ "creation": "2022-01-21 23:56:36.748609",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "member_image",
+  "did_not_vote",
+  "column_break_3",
+  "kaina",
+  "senior",
+  "lgbtq",
+  "column_break_7",
+  "ka_ina_solo_parent",
+  "section_break_5",
+  "dob",
+  "full_name",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "cvlid",
+  "column_break_6",
+  "brgy",
+  "prcnt",
+  "cluster",
+  "lead",
+  "coor",
+  "lead_coordinator",
+  "details_section",
+  "member",
+  "column_break_14",
+  "leader",
+  "column_break_16",
+  "coordinator",
+  "column_break_29",
+  "lead_coor",
+  "unique_id",
+  "workflow_section",
+  "id_printed",
+  "willing",
+  "column_break_20",
+  "voted",
+  "delivered",
+  "column_break_25",
+  "category",
+  "amended_from",
+  "lft",
+  "rgt",
+  "is_group",
+  "old_parent",
+  "parent_cvl_2022"
+ ],
+ "fields": [
+  {
+   "fieldname": "member_image",
+   "fieldtype": "Attach Image",
+   "label": "Member Image"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "did_not_vote",
+   "fieldtype": "Check",
+   "label": "Did not Vote"
+  },
+  {
+   "fieldname": "column_break_3",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "kaina",
+   "fieldtype": "Check",
+   "in_standard_filter": 1,
+   "label": "Ka-ina"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "senior",
+   "fieldtype": "Check",
+   "label": "Senior"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "lgbtq",
+   "fieldtype": "Check",
+   "label": "LGBTQ"
+  },
+  {
+   "fieldname": "column_break_7",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "ka_ina_solo_parent",
+   "fieldtype": "Check",
+   "label": "Ka ina (Solo Parent)"
+  },
+  {
+   "fieldname": "section_break_5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "dob",
+   "fieldtype": "Date",
+   "label": "DOB"
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "label": "Full Name"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "cvlid",
+   "fieldtype": "Data",
+   "label": "CVLID"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "brgy",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "BRGY",
+   "options": "Brgy"
+  },
+  {
+   "fieldname": "prcnt",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "PRCNT",
+   "options": "Precinct"
+  },
+  {
+   "fieldname": "cluster",
+   "fieldtype": "Data",
+   "label": "CLUSTER"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "lead",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "LEAD",
+   "options": "Lipad Hermosa Leader"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "coor",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "COOR",
+   "options": "Lipad Hermosa Coordinator"
+  },
+  {
+   "allow_on_submit": 1,
+   "fetch_from": "coor.lead_coordinator",
+   "fetch_if_empty": 1,
+   "fieldname": "lead_coordinator",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Lead Coordinator",
+   "options": "Lead Coordinator"
+  },
+  {
+   "fieldname": "details_section",
+   "fieldtype": "Section Break",
+   "label": "DETAILS"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "member",
+   "fieldtype": "Check",
+   "label": "MEMBER",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_14",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "leader",
+   "fieldtype": "Check",
+   "in_standard_filter": 1,
+   "label": "LEADER",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "coordinator",
+   "fieldtype": "Check",
+   "in_standard_filter": 1,
+   "label": "COORDINATOR",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_29",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "lead_coor",
+   "fieldtype": "Check",
+   "in_standard_filter": 1,
+   "label": "LEAD COOR"
+  },
+  {
+   "fieldname": "unique_id",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "unique id",
+   "unique": 1
+  },
+  {
+   "fieldname": "workflow_section",
+   "fieldtype": "Section Break",
+   "label": "WORKFLOW"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "id_printed",
+   "fieldtype": "Check",
+   "in_standard_filter": 1,
+   "label": "ID Printed",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "willing",
+   "fieldtype": "Check",
+   "in_standard_filter": 1,
+   "label": "Willing",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_20",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "voted",
+   "fieldtype": "Check",
+   "in_standard_filter": 1,
+   "label": "Voted",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "delivered",
+   "fieldtype": "Check",
+   "in_standard_filter": 1,
+   "label": "Delivered",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_25",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": "Likely to Vote, Likely to Support\nUnlikely to Vote, Likely to Support\nUnlikely to Vote, Unlikely to Support\nLikely to Vote, Unlikely to Support",
+   "read_only": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "CVL 2022",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "lft",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Left",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "rgt",
+   "fieldtype": "Int",
+   "hidden": 1,
+   "label": "Right",
+   "no_copy": 1,
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "is_group",
+   "fieldtype": "Check",
+   "label": "Is Group"
+  },
+  {
+   "fieldname": "old_parent",
+   "fieldtype": "Link",
+   "label": "Old Parent",
+   "options": "CVL 2022"
+  },
+  {
+   "fieldname": "parent_cvl_2022",
+   "fieldtype": "Link",
+   "label": "Parent CVL 2022",
+   "options": "CVL 2022"
+  }
+ ],
+ "image_field": "member_image",
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "is_tree": 1,
+ "links": [],
+ "modified": "2022-01-24 00:15:27.976277",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "CVL 2022",
+ "nsm_parent_field": "parent_cvl_2022",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Leader",
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Coordinator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HQ",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

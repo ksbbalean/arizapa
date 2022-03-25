@@ -1,0 +1,210 @@
+{
+ "actions": [],
+ "allow_events_in_timeline": 1,
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:{full_name} {precnt}",
+ "creation": "2021-12-18 02:03:59.651387",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "cvl",
+  "full_name",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "column_break_5",
+  "cvl_id",
+  "brgy",
+  "precnt",
+  "cluster",
+  "lead_coordinator",
+  "column_break_9",
+  "leader",
+  "lead_cordinator_child",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fetch_from": "cvl.full_name",
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "FULL NAME",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "cvl.first_name",
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "FIRST NAME",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "cvl.middle_name",
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "MIDDLE NAME",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "cvl.last_name",
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "LAST NAME",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cvl_id",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "CVL ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "brgy",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "BRGY",
+   "options": "Brgy",
+   "read_only": 1
+  },
+  {
+   "fieldname": "precnt",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Precinct",
+   "options": "Precinct",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cluster",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "CLUSTER",
+   "read_only": 1
+  },
+  {
+   "fieldname": "lead_coordinator",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Lead Coordinator",
+   "options": "Lead Coordinator"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "leader",
+   "fieldtype": "Table",
+   "label": "Leader",
+   "options": "C TO L"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Coordinator 2022",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "lead_cordinator_child",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Lead Cordinator Child"
+  },
+  {
+   "fieldname": "cvl",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "CVL",
+   "options": "CVL 2022 Voters",
+   "reqd": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "group": "CVL",
+   "link_doctype": "Leader 2022",
+   "link_fieldname": "coordinator"
+  },
+  {
+   "group": "CVL",
+   "link_doctype": "Member 2022",
+   "link_fieldname": "coordinator"
+  }
+ ],
+ "modified": "2022-03-14 17:57:52.441102",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "Coordinator 2022",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HQ",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Kelvin",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "BIG 4",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "lead_coordinator",
+ "sort_order": "DESC",
+ "title_field": "full_name",
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
+}

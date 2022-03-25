@@ -1,0 +1,169 @@
+{
+ "actions": [],
+ "creation": "2021-08-24 23:52:08.405496",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "db_link",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "requirements_section",
+  "feasibility_study",
+  "brgy_certificate",
+  "kasunduan_form",
+  "valid_id",
+  "amount_requested",
+  "assessment_result_section",
+  "assessment_mark_out_of_10",
+  "note",
+  "column_break_13",
+  "assessment_manager",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "db_link",
+   "fieldtype": "Link",
+   "label": "DB LINK",
+   "options": "Hermosa DB"
+  },
+  {
+   "fetch_from": "db_link.first_name",
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name"
+  },
+  {
+   "fetch_from": "db_link.middle_name",
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fetch_from": "db_link.last_name",
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "requirements_section",
+   "fieldtype": "Section Break",
+   "label": "Requirements"
+  },
+  {
+   "default": "0",
+   "fieldname": "feasibility_study",
+   "fieldtype": "Check",
+   "label": "Feasibility Study",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "brgy_certificate",
+   "fieldtype": "Check",
+   "label": "Brgy. Certificate",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "kasunduan_form",
+   "fieldtype": "Check",
+   "label": "Kasunduan Form",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "valid_id",
+   "fieldtype": "Check",
+   "label": "Valid ID",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amount_requested",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount Requested",
+   "reqd": 1
+  },
+  {
+   "fieldname": "assessment_result_section",
+   "fieldtype": "Section Break",
+   "label": "Assessment Result"
+  },
+  {
+   "fieldname": "assessment_mark_out_of_10",
+   "fieldtype": "Select",
+   "label": "Assessment Mark (Out of 10)",
+   "options": "\n0\n1\n2\n3\n4\n5\n6\n7\n8\n9\n10",
+   "reqd": 1
+  },
+  {
+   "fieldname": "note",
+   "fieldtype": "Small Text",
+   "label": "Note",
+   "reqd": 1
+  },
+  {
+   "fieldname": "column_break_13",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "assessment_manager",
+   "fieldtype": "Link",
+   "label": "Assessment Manager",
+   "options": "User",
+   "reqd": 1
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Seed Capital",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2022-01-24 01:18:20.314718",
+ "modified_by": "Administrator",
+ "module": "MSWD",
+ "name": "Seed Capital",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Grants",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

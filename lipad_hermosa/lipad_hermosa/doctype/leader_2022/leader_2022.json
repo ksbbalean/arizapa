@@ -1,0 +1,216 @@
+{
+ "actions": [],
+ "allow_events_in_timeline": 1,
+ "allow_import": 1,
+ "autoname": "format:{full_name} {precnt}",
+ "creation": "2021-12-18 02:01:53.806431",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "cvl",
+  "full_name",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "cvl_id",
+  "printed",
+  "column_break_6",
+  "brgy",
+  "precnt",
+  "cluster",
+  "details_column",
+  "coordinator",
+  "lead_coordinator",
+  "column_break_9",
+  "member",
+  "cordinator_child"
+ ],
+ "fields": [
+  {
+   "fetch_from": "cvl.full_name",
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "FULL NAME",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "cvl.first_name",
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "FIRST NAME",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "cvl.middle_name",
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "MIDDLE NAME",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "cvl.last_name",
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "LAST NAME",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cvl_id",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "CVL ID",
+   "read_only": 1
+  },
+  {
+   "fieldname": "brgy",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "BRGY",
+   "options": "Brgy",
+   "read_only": 1
+  },
+  {
+   "fieldname": "precnt",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Precinct",
+   "options": "Precinct",
+   "read_only": 1
+  },
+  {
+   "fieldname": "cluster",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "CLUSTER",
+   "read_only": 1
+  },
+  {
+   "fieldname": "details_column",
+   "fieldtype": "Column Break",
+   "label": "Details",
+   "read_only": 1
+  },
+  {
+   "fieldname": "coordinator",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Coordinator",
+   "options": "Coordinator 2022"
+  },
+  {
+   "fieldname": "lead_coordinator",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "label": "Lead Coordinator",
+   "options": "Lead Coordinator"
+  },
+  {
+   "fieldname": "column_break_9",
+   "fieldtype": "Section Break"
+  },
+  {
+   "allow_bulk_edit": 1,
+   "fieldname": "member",
+   "fieldtype": "Table",
+   "label": "Member",
+   "options": "L TO M"
+  },
+  {
+   "fieldname": "cordinator_child",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "label": "Cordinator Child "
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "cvl",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "CVL",
+   "options": "CVL 2022 Voters",
+   "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "printed",
+   "fieldtype": "Check",
+   "label": "Printed"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [
+  {
+   "group": "CVL",
+   "link_doctype": "Member 2022",
+   "link_fieldname": "leader"
+  }
+ ],
+ "modified": "2022-03-14 17:58:50.252630",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "Leader 2022",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HQ",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Kelvin",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "BIG 4",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "coordinator",
+ "sort_order": "DESC",
+ "title_field": "full_name",
+ "track_changes": 1
+}

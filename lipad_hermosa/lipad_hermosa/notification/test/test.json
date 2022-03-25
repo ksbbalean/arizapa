@@ -1,0 +1,31 @@
+{
+ "attach_print": 0,
+ "channel": "System Notification",
+ "creation": "2022-02-23 02:59:22.032880",
+ "days_in_advance": 0,
+ "docstatus": 0,
+ "doctype": "Notification",
+ "document_type": "Hermosa Support 2022",
+ "enabled": 1,
+ "event": "Value Change",
+ "idx": 0,
+ "is_standard": 1,
+ "message": "Image has been captured",
+ "modified": "2022-03-09 19:09:19.717688",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "test",
+ "owner": "Administrator",
+ "property_value": "Image captured",
+ "recipients": [
+  {
+   "receiver_by_document_field": "owner",
+   "receiver_by_role": "All"
+  }
+ ],
+ "send_system_notification": 0,
+ "send_to_all_assignees": 0,
+ "set_property_after_alert": "workflow_state",
+ "subject": "{{doc.name}} Image Captured",
+ "value_changed": "member_image"
+}

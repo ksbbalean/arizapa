@@ -1,0 +1,102 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2021-12-18 02:01:28.249168",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "leader",
+  "full_name",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "precnt",
+  "brgy",
+  "dob",
+  "cluster"
+ ],
+ "fields": [
+  {
+   "fieldname": "leader",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Leader",
+   "options": "CVL 2022 Voters",
+   "reqd": 1
+  },
+  {
+   "fetch_from": "leader.full_name",
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "leader.first_name",
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "leader.middle_name",
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "leader.last_name",
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "leader.prcnt",
+   "fieldname": "precnt",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Precinct",
+   "options": "Precinct",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "leader.brgy",
+   "fieldname": "brgy",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "BRGY",
+   "options": "Brgy",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "leader.dob",
+   "fieldname": "dob",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "DOB",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "leader.cluster",
+   "fieldname": "cluster",
+   "fieldtype": "Data",
+   "label": "CLUSTER",
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2022-02-21 15:22:54.661686",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "C TO L",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

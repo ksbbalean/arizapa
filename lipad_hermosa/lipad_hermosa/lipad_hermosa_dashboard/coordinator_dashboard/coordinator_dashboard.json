@@ -1,0 +1,27 @@
+{
+ "cards": [
+  {
+   "card": "A. Rivera Coordinator"
+  },
+  {
+   "card": "Almacen Coordinator"
+  }
+ ],
+ "charts": [
+  {
+   "width": "Half"
+  }
+ ],
+ "creation": "2022-02-10 13:58:00.932511",
+ "dashboard_name": "Coordinator Dashboard",
+ "docstatus": 0,
+ "doctype": "Dashboard",
+ "idx": 0,
+ "is_default": 0,
+ "is_standard": 1,
+ "modified": "2022-02-10 13:58:06.641947",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "Coordinator Dashboard",
+ "owner": "Administrator"
+}

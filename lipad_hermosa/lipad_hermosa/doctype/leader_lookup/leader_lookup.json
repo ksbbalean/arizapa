@@ -1,0 +1,90 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:full_name",
+ "creation": "2022-03-19 00:01:00.326529",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "lead_coordinator",
+  "full_name",
+  "column_break_4",
+  "brgy",
+  "leader_show_up_table_section",
+  "leader_lookup_table"
+ ],
+ "fields": [
+  {
+   "fetch_from": "leader.lead_coordinator",
+   "fieldname": "lead_coordinator",
+   "fieldtype": "Link",
+   "label": "Lead Coordinator",
+   "options": "Lead Coordinator"
+  },
+  {
+   "fetch_from": "lead_coordinator.full_name",
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "lead_coordinator.brgy",
+   "fieldname": "brgy",
+   "fieldtype": "Link",
+   "label": "Brgy",
+   "options": "Brgy"
+  },
+  {
+   "fieldname": "leader_show_up_table_section",
+   "fieldtype": "Section Break",
+   "label": "Leader Show up Table"
+  },
+  {
+   "fieldname": "leader_lookup_table",
+   "fieldtype": "Table",
+   "label": "Leader Lookup Table",
+   "options": "Leader Showup"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2022-03-19 11:23:49.445053",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "Leader Lookup",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HQ",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

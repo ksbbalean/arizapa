@@ -1,0 +1,102 @@
+{
+ "actions": [],
+ "autoname": "format:{first_name} {middle_name} {last_name}",
+ "creation": "2021-09-30 20:30:46.913554",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "cvlid",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "column_break_5",
+  "precinct",
+  "brgy",
+  "cluster",
+  "coor"
+ ],
+ "fields": [
+  {
+   "fetch_from": "db_link.cvlid",
+   "fieldname": "cvlid",
+   "fieldtype": "Data",
+   "label": "CVLID"
+  },
+  {
+   "fetch_from": "db_link.first_name",
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "FIRST NAME"
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "MIDDLE NAME"
+  },
+  {
+   "fetch_from": "db_link.last_name",
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "LAST NAME"
+  },
+  {
+   "fieldname": "column_break_5",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "precinct",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Precinct",
+   "options": "Precinct"
+  },
+  {
+   "fieldname": "brgy",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "Brgy",
+   "options": "Brgy"
+  },
+  {
+   "fetch_from": "db_link.cluster",
+   "fieldname": "cluster",
+   "fieldtype": "Data",
+   "label": "CLUSTER"
+  },
+  {
+   "fieldname": "coor",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "COOR",
+   "options": "COORDINATOR"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2022-01-24 00:15:32.314250",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "LEADER",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

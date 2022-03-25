@@ -1,0 +1,219 @@
+{
+ "actions": [],
+ "autoname": "field:full_name",
+ "creation": "2021-07-20 00:57:57.613187",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "db_link",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "full_name",
+  "address_section",
+  "barangay",
+  "street",
+  "house_number",
+  "full_address",
+  "contact_details_section",
+  "mobile",
+  "email",
+  "requirements_section",
+  "cafoa",
+  "request_letter",
+  "medical_certificate",
+  "hospital_soa",
+  "prescription",
+  "valid_id",
+  "column_break_19",
+  "birth_certificate",
+  "baptismal_certificate",
+  "marriage_contract",
+  "barangay_certification",
+  "barangay_certificate_of_indigency"
+ ],
+ "fields": [
+  {
+   "fieldname": "db_link",
+   "fieldtype": "Link",
+   "label": "DB LINK",
+   "options": "Hermosa DB"
+  },
+  {
+   "fetch_from": "db_link.first_name",
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name"
+  },
+  {
+   "fetch_from": "db_link.middle_name",
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fetch_from": "db_link.last_name",
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "unique": 1
+  },
+  {
+   "fieldname": "address_section",
+   "fieldtype": "Section Break",
+   "label": "Address"
+  },
+  {
+   "fieldname": "barangay",
+   "fieldtype": "Data",
+   "label": "Barangay"
+  },
+  {
+   "fieldname": "street",
+   "fieldtype": "Data",
+   "label": "Street"
+  },
+  {
+   "fieldname": "house_number",
+   "fieldtype": "Data",
+   "label": "House Number"
+  },
+  {
+   "fieldname": "full_address",
+   "fieldtype": "Data",
+   "label": "Full Address"
+  },
+  {
+   "fieldname": "contact_details_section",
+   "fieldtype": "Section Break",
+   "label": "Contact Details"
+  },
+  {
+   "fieldname": "mobile",
+   "fieldtype": "Data",
+   "label": "Mobile"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "label": "Email"
+  },
+  {
+   "fieldname": "requirements_section",
+   "fieldtype": "Section Break",
+   "label": "Requirements"
+  },
+  {
+   "default": "0",
+   "fieldname": "cafoa",
+   "fieldtype": "Check",
+   "label": "CAFOA"
+  },
+  {
+   "default": "0",
+   "fieldname": "request_letter",
+   "fieldtype": "Check",
+   "label": "REQUEST LETTER"
+  },
+  {
+   "default": "0",
+   "fieldname": "medical_certificate",
+   "fieldtype": "Check",
+   "label": "MEDICAL CERTIFICATE"
+  },
+  {
+   "default": "0",
+   "fieldname": "hospital_soa",
+   "fieldtype": "Check",
+   "label": "HOSPITAL SOA"
+  },
+  {
+   "default": "0",
+   "fieldname": "prescription",
+   "fieldtype": "Check",
+   "label": "PRESCRIPTION"
+  },
+  {
+   "default": "0",
+   "fieldname": "valid_id",
+   "fieldtype": "Check",
+   "label": "VALID ID"
+  },
+  {
+   "fieldname": "column_break_19",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "birth_certificate",
+   "fieldtype": "Check",
+   "label": "BIRTH CERTIFICATE"
+  },
+  {
+   "default": "0",
+   "fieldname": "baptismal_certificate",
+   "fieldtype": "Check",
+   "label": "BAPTISMAL CERTIFICATE"
+  },
+  {
+   "default": "0",
+   "fieldname": "marriage_contract",
+   "fieldtype": "Check",
+   "label": "MARRIAGE CONTRACT"
+  },
+  {
+   "default": "0",
+   "fieldname": "barangay_certification",
+   "fieldtype": "Check",
+   "label": "BARANGAY CERTIFICATION"
+  },
+  {
+   "default": "0",
+   "fieldname": "barangay_certificate_of_indigency",
+   "fieldtype": "Check",
+   "label": "BARANGAY CERTIFICATE OF INDIGENCY"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2022-01-24 00:18:28.805394",
+ "modified_by": "Administrator",
+ "module": "MSWD",
+ "name": "Grant Applicant",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Grants",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

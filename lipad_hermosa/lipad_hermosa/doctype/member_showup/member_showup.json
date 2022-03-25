@@ -1,0 +1,50 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:support_link",
+ "creation": "2022-03-18 01:10:39.433308",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "support_link",
+  "full_name",
+  "state"
+ ],
+ "fields": [
+  {
+   "fieldname": "support_link",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Support Link",
+   "options": "Hermosa Support 2022",
+   "unique": 1
+  },
+  {
+   "fetch_from": "support_link.full_name",
+   "fetch_if_empty": 1,
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Full Name"
+  },
+  {
+   "fetch_from": "support_link.workflow_state",
+   "fieldname": "state",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "State"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2022-03-18 01:10:39.433308",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "Member Showup",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

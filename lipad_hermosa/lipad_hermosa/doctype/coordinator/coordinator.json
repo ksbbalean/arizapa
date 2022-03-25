@@ -1,0 +1,88 @@
+{
+ "actions": [],
+ "allow_events_in_timeline": 1,
+ "allow_import": 1,
+ "autoname": "format:{first_name} {middle_name} {last_name}",
+ "creation": "2021-09-30 20:31:28.714414",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "full_name",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "cvl_id",
+  "brgy",
+  "precnt",
+  "cluster"
+ ],
+ "fields": [
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "FULL NAME"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "FIRST NAME"
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "MIDDLE NAME"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "LAST NAME"
+  },
+  {
+   "fieldname": "cvl_id",
+   "fieldtype": "Data",
+   "label": "CVL ID"
+  },
+  {
+   "fieldname": "brgy",
+   "fieldtype": "Select",
+   "label": "BRGY",
+   "options": "A. RIVERA (POB.)\nALMACEN\nBACONG\nBALSIC\nBAMBAN\nBURGOS-SOLIMAN (POB.)\nCATANING (POB.)\nCULIS\nDAUNGAN (POB.)\nJUDGE ROMAN CRUZ  SR. (MANDAMA)\nMABIGA\nMABUCO\nMAITE\nMAMBOG - MANDAMA\nPALIHAN\nPANDATUNG\nPULO\nSABA\nSACRIFICE VALLEY\nSAN PEDRO (POB.)\nSANTO CRISTO (POB.)\nSUMALO\nTIPO"
+  },
+  {
+   "fieldname": "precnt",
+   "fieldtype": "Data",
+   "label": "PRECNT"
+  },
+  {
+   "fieldname": "cluster",
+   "fieldtype": "Data",
+   "label": "CLUSTER"
+  }
+ ],
+ "hide_toolbar": 1,
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2022-01-24 00:15:17.896388",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "COORDINATOR",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

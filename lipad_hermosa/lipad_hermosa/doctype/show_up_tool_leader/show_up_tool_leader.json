@@ -1,0 +1,97 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:full_name",
+ "creation": "2022-03-23 11:42:46.170215",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "coordinator",
+  "full_name",
+  "lead_coordinator",
+  "column_break_4",
+  "brgy",
+  "member_state_section",
+  "leaders_table"
+ ],
+ "fields": [
+  {
+   "fieldname": "coordinator",
+   "fieldtype": "Link",
+   "label": "Coordinator",
+   "options": "Coordinator 2022"
+  },
+  {
+   "fetch_from": "coordinator.full_name",
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "unique": 1
+  },
+  {
+   "fetch_from": "coordinator.lead_coordinator",
+   "fieldname": "lead_coordinator",
+   "fieldtype": "Link",
+   "label": "Lead Coordinator",
+   "options": "Lead Coordinator"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "coordinator.brgy",
+   "fieldname": "brgy",
+   "fieldtype": "Link",
+   "label": "Brgy",
+   "options": "Brgy"
+  },
+  {
+   "fieldname": "member_state_section",
+   "fieldtype": "Section Break",
+   "label": "Leader State"
+  },
+  {
+   "fieldname": "leaders_table",
+   "fieldtype": "Table",
+   "label": "Leaders Table",
+   "options": "Leader Show up Table"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2022-03-23 11:51:47.017664",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "Show up Tool Leader",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HQ",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

@@ -1,0 +1,221 @@
+{
+ "actions": [],
+ "creation": "2021-08-24 23:54:39.833584",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "db_link",
+  "minor_details_section",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "parentguardian_section",
+  "first_name_of_applicant",
+  "middle_name_of_applicant",
+  "last_name_of_applicant",
+  "requirements_section",
+  "birth_certificate",
+  "marriage_contract",
+  "notarized_consent",
+  "affidavit_of_support",
+  "certificate_of_employment",
+  "itr",
+  "bank_certification",
+  "column_break_18",
+  "1x1_picture",
+  "passport",
+  "visa",
+  "cenomar",
+  "death_certificate",
+  "legal_guardianship",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "db_link",
+   "fieldtype": "Link",
+   "label": "DB LINK",
+   "options": "Hermosa DB"
+  },
+  {
+   "fieldname": "minor_details_section",
+   "fieldtype": "Section Break",
+   "label": "Minor Details"
+  },
+  {
+   "fetch_from": "db_link.first_name",
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name"
+  },
+  {
+   "fetch_from": "db_link.middle_name",
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fetch_from": "db_link.last_name",
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last name"
+  },
+  {
+   "fieldname": "parentguardian_section",
+   "fieldtype": "Section Break",
+   "label": "Parent/Guardian"
+  },
+  {
+   "fieldname": "first_name_of_applicant",
+   "fieldtype": "Data",
+   "label": "First Name of Applicant"
+  },
+  {
+   "fieldname": "middle_name_of_applicant",
+   "fieldtype": "Data",
+   "label": "Middle Name of Applicant"
+  },
+  {
+   "fieldname": "last_name_of_applicant",
+   "fieldtype": "Data",
+   "label": "Last Name of Applicant"
+  },
+  {
+   "fieldname": "requirements_section",
+   "fieldtype": "Section Break",
+   "label": "Requirements"
+  },
+  {
+   "default": "0",
+   "fieldname": "birth_certificate",
+   "fieldtype": "Check",
+   "label": "Birth Certificate"
+  },
+  {
+   "default": "0",
+   "fieldname": "marriage_contract",
+   "fieldtype": "Check",
+   "label": "Marriage Contract"
+  },
+  {
+   "default": "0",
+   "fieldname": "notarized_consent",
+   "fieldtype": "Check",
+   "label": "Notarized Consent"
+  },
+  {
+   "default": "0",
+   "fieldname": "affidavit_of_support",
+   "fieldtype": "Check",
+   "label": "Affidavit of Support"
+  },
+  {
+   "default": "0",
+   "fieldname": "certificate_of_employment",
+   "fieldtype": "Check",
+   "label": "Certificate of Employment"
+  },
+  {
+   "default": "0",
+   "fieldname": "itr",
+   "fieldtype": "Check",
+   "label": "ITR"
+  },
+  {
+   "default": "0",
+   "fieldname": "bank_certification",
+   "fieldtype": "Check",
+   "label": "Bank Certification"
+  },
+  {
+   "fieldname": "column_break_18",
+   "fieldtype": "Column Break"
+  },
+  {
+   "default": "0",
+   "fieldname": "1x1_picture",
+   "fieldtype": "Check",
+   "label": "1x1 Picture"
+  },
+  {
+   "default": "0",
+   "fieldname": "passport",
+   "fieldtype": "Check",
+   "label": "Passport"
+  },
+  {
+   "default": "0",
+   "fieldname": "visa",
+   "fieldtype": "Check",
+   "label": "Visa"
+  },
+  {
+   "default": "0",
+   "fieldname": "cenomar",
+   "fieldtype": "Check",
+   "label": "CENOMAR"
+  },
+  {
+   "default": "0",
+   "fieldname": "death_certificate",
+   "fieldtype": "Check",
+   "label": "Death Certificate"
+  },
+  {
+   "default": "0",
+   "fieldname": "legal_guardianship",
+   "fieldtype": "Check",
+   "label": "Legal Guardianship"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Travel Clearance",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2022-01-24 01:19:24.358733",
+ "modified_by": "Administrator",
+ "module": "MSWD",
+ "name": "Travel Clearance",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Grants",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

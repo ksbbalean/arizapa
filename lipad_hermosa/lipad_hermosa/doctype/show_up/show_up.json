@@ -1,0 +1,105 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "field:full_name",
+ "creation": "2022-03-18 01:11:38.921270",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "leader",
+  "full_name",
+  "lead_coordinator",
+  "coordinator",
+  "column_break_4",
+  "brgy",
+  "member_state_section",
+  "state"
+ ],
+ "fields": [
+  {
+   "fieldname": "leader",
+   "fieldtype": "Link",
+   "label": "Leader",
+   "options": "Leader 2022"
+  },
+  {
+   "fetch_from": "leader.full_name",
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name",
+   "unique": 1
+  },
+  {
+   "fetch_from": "leader.lead_coordinator",
+   "fieldname": "lead_coordinator",
+   "fieldtype": "Link",
+   "label": "Lead Coordinator",
+   "options": "Lead Coordinator"
+  },
+  {
+   "fetch_from": "leader.coordinator",
+   "fieldname": "coordinator",
+   "fieldtype": "Link",
+   "label": "Coordinator",
+   "options": "Coordinator 2022"
+  },
+  {
+   "fieldname": "column_break_4",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "leader.brgy",
+   "fieldname": "brgy",
+   "fieldtype": "Link",
+   "label": "Brgy",
+   "options": "Brgy"
+  },
+  {
+   "fieldname": "member_state_section",
+   "fieldtype": "Section Break",
+   "label": "Member State"
+  },
+  {
+   "fieldname": "state",
+   "fieldtype": "Table",
+   "label": "State",
+   "options": "Member Showup"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2022-03-18 01:41:50.063446",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "Show up",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HQ",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

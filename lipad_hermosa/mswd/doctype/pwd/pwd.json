@@ -1,0 +1,123 @@
+{
+ "actions": [],
+ "creation": "2021-08-24 23:50:31.297333",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "db_link",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "requirements_section",
+  "brgy_certificate",
+  "medical_certificate",
+  "1x1_picture",
+  "filled_out_application_form",
+  "amended_from"
+ ],
+ "fields": [
+  {
+   "fieldname": "db_link",
+   "fieldtype": "Link",
+   "label": "DB LINK",
+   "options": "Hermosa DB"
+  },
+  {
+   "fetch_from": "db_link.first_name",
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name"
+  },
+  {
+   "fetch_from": "db_link.middle_name",
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name"
+  },
+  {
+   "fetch_from": "db_link.last_name",
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "requirements_section",
+   "fieldtype": "Section Break",
+   "label": "Requirements"
+  },
+  {
+   "default": "0",
+   "fieldname": "brgy_certificate",
+   "fieldtype": "Check",
+   "label": "Brgy Certificate"
+  },
+  {
+   "default": "0",
+   "fieldname": "medical_certificate",
+   "fieldtype": "Check",
+   "label": "Medical Certificate"
+  },
+  {
+   "default": "0",
+   "fieldname": "1x1_picture",
+   "fieldtype": "Check",
+   "label": "1x1 Picture"
+  },
+  {
+   "default": "0",
+   "fieldname": "filled_out_application_form",
+   "fieldtype": "Check",
+   "label": "Filled out Application Form"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "PWD",
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2022-01-24 01:18:00.324079",
+ "modified_by": "Administrator",
+ "module": "MSWD",
+ "name": "PWD",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "amend": 1,
+   "cancel": 1,
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Grants",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}

@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include lipad_hermosa *.css
+recursive-include lipad_hermosa *.csv
+recursive-include lipad_hermosa *.html
+recursive-include lipad_hermosa *.ico
+recursive-include lipad_hermosa *.js
+recursive-include lipad_hermosa *.json
+recursive-include lipad_hermosa *.md
+recursive-include lipad_hermosa *.png
+recursive-include lipad_hermosa *.py
+recursive-include lipad_hermosa *.svg
+recursive-include lipad_hermosa *.txt
+recursive-exclude lipad_hermosa *.pyc

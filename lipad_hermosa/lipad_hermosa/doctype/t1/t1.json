@@ -1,0 +1,110 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "creation": "2022-02-15 13:40:04.256005",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "name1",
+  "full_name",
+  "remarks_type",
+  "lccl",
+  "lccl_full_name",
+  "assuming_role",
+  "column_break_6",
+  "lead_coordinator",
+  "coordinator",
+  "leader",
+  "brgy"
+ ],
+ "fields": [
+  {
+   "fieldname": "name1",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "HERMOSA SUPPORT",
+   "options": "Hermosa Support 2022"
+  },
+  {
+   "fetch_from": "name1.full_name",
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Full Name"
+  },
+  {
+   "fetch_from": "name1.lead_coordinator",
+   "fieldname": "lead_coordinator",
+   "fieldtype": "Link",
+   "label": "Lead Coordinator",
+   "options": "Lead Coordinator",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "name1.coor",
+   "fieldname": "coordinator",
+   "fieldtype": "Link",
+   "label": "Coordinator",
+   "options": "Coordinator 2022",
+   "read_only": 1
+  },
+  {
+   "fetch_from": "name1.brgy",
+   "fieldname": "brgy",
+   "fieldtype": "Link",
+   "label": "Brgy",
+   "options": "Brgy",
+   "read_only": 1
+  },
+  {
+   "fieldname": "remarks_type",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Remarks Type",
+   "options": "\nDouble Entry\nNo Record"
+  },
+  {
+   "fieldname": "assuming_role",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Assuming Role",
+   "options": "\nMember\nLeader\nCoordinator"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fetch_from": "name1.lead_full_name",
+   "fieldname": "leader",
+   "fieldtype": "Data",
+   "label": "Leader",
+   "read_only": 1
+  },
+  {
+   "fieldname": "lccl",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "LCCL",
+   "options": "Hermosa Support 2022"
+  },
+  {
+   "fetch_from": "lccl.full_name",
+   "fieldname": "lccl_full_name",
+   "fieldtype": "Data",
+   "label": "LCCL Full Name"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "istable": 1,
+ "links": [],
+ "modified": "2022-02-15 15:30:22.532563",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "T1",
+ "owner": "Administrator",
+ "permissions": [],
+ "sort_field": "modified",
+ "sort_order": "DESC"
+}

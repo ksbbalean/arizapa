@@ -1,0 +1,248 @@
+{
+ "actions": [],
+ "allow_events_in_timeline": 1,
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:hermosa_id",
+ "creation": "2021-07-20 01:38:44.281269",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "hermosa_id",
+  "member_image",
+  "hh_number",
+  "hh_head",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "ext_name",
+  "full_name",
+  "column_break_10",
+  "sex",
+  "role",
+  "birth_date",
+  "sector",
+  "health_condtion",
+  "barangay",
+  "psgc",
+  "contact_number",
+  "dswd_data",
+  "details_section",
+  "precint",
+  "cvl_id",
+  "id_printed",
+  "willing",
+  "voted",
+  "delivered",
+  "column_break_25",
+  "category"
+ ],
+ "fields": [
+  {
+   "fieldname": "hermosa_id",
+   "fieldtype": "Data",
+   "label": "Hermosa ID",
+   "unique": 1
+  },
+  {
+   "fieldname": "member_image",
+   "fieldtype": "Attach Image",
+   "hidden": 1,
+   "label": "Member Image"
+  },
+  {
+   "fieldname": "hh_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "HH Number"
+  },
+  {
+   "fieldname": "hh_head",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "HH Head",
+   "options": "HEAD"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "in_list_view": 1,
+   "in_preview": 1,
+   "in_standard_filter": 1,
+   "label": "First Name"
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "Middle Name"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "in_standard_filter": 1,
+   "label": "Last Name"
+  },
+  {
+   "default": "`",
+   "fieldname": "ext_name",
+   "fieldtype": "Select",
+   "in_standard_filter": 1,
+   "label": "Ext Name",
+   "options": "`\nI\nII\nIII\nIV\nJ.R\nJR\nJR.\nSR\nSR.\nVII"
+  },
+  {
+   "bold": 1,
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "in_standard_filter": 1,
+   "label": "Full Name",
+   "search_index": 1
+  },
+  {
+   "fieldname": "column_break_10",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "sex",
+   "fieldtype": "Select",
+   "label": "Sex",
+   "options": "M\nF"
+  },
+  {
+   "fieldname": "role",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Role",
+   "options": "Ama / Ina\nAnak\nApo\nAsawa\nBayaw o Hipag\nIba pang Kamag-anak\nKapatid\nPuno ng Pamilya"
+  },
+  {
+   "fieldname": "birth_date",
+   "fieldtype": "Data",
+   "label": "Birth Date"
+  },
+  {
+   "fieldname": "sector",
+   "fieldtype": "Select",
+   "label": "Sector",
+   "options": "A - Nakatatanda\nB - Buntis\nC - Nagpapasusong Ina\nD - PWD\nE - Solo Parent\nF - Walang Tirahan\nW - Wala sa pagpipilian"
+  },
+  {
+   "fieldname": "health_condtion",
+   "fieldtype": "Select",
+   "label": "Health Condtion",
+   "options": "0 - Wala sa pagpipilian\n1 - Sakit sa Puso\n2 - Altapresyon\n3 - Sakit sa baga\n4 - Diyabetis\n5 - Kanser"
+  },
+  {
+   "fieldname": "barangay",
+   "fieldtype": "Select",
+   "label": "Barangay",
+   "options": "A. RIVERA (POB.)\nALMACEN\nBACONG\nBALSIC\nBAMBAN\nBURGOS-SOLIMAN (POB.)\nCATANING (POB.)\nCULIS\nDAUNGAN (POB.)\nJUDGE ROMAN CRUZ SR. (MANDAMA)\nMABIGA\nMABUCO\nMAITE\nMAMBOG - MANDAMA\nPALIHAN\nPANDATUNG\nPULO\nSABA\nSACRIFICE VALLEY\nSAN PEDRO (POB.)\nSANTO CRISTO (POB.)\nSUMALO\nTIPO"
+  },
+  {
+   "fieldname": "psgc",
+   "fieldtype": "Data",
+   "label": "PSGC"
+  },
+  {
+   "fieldname": "contact_number",
+   "fieldtype": "Data",
+   "label": "Contact Number"
+  },
+  {
+   "default": "0",
+   "fieldname": "dswd_data",
+   "fieldtype": "Check",
+   "label": "DSWD DATA"
+  },
+  {
+   "fieldname": "details_section",
+   "fieldtype": "Section Break",
+   "label": "DETAILS"
+  },
+  {
+   "fieldname": "precint",
+   "fieldtype": "Data",
+   "label": "Precint"
+  },
+  {
+   "fieldname": "cvl_id",
+   "fieldtype": "Data",
+   "label": "CVL ID"
+  },
+  {
+   "default": "0",
+   "fieldname": "id_printed",
+   "fieldtype": "Check",
+   "label": "ID Printed",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "willing",
+   "fieldtype": "Check",
+   "label": "Willing",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "voted",
+   "fieldtype": "Check",
+   "label": "Voted",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "delivered",
+   "fieldtype": "Check",
+   "label": "Delivered",
+   "read_only": 1
+  },
+  {
+   "fieldname": "column_break_25",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "category",
+   "fieldtype": "Select",
+   "label": "Category",
+   "options": "Likely to Vote, Likely to Support\nUnlikely to Vote, Likely to Support\nUnlikely to Vote, Unlikely to Support\nLikely to Vote, Unlikely to Support"
+  }
+ ],
+ "image_field": "member_image",
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2022-01-24 00:15:18.630337",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "Hermosa DB",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "import": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "select": 1,
+   "set_user_permissions": 1,
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "quick_entry": 1,
+ "restrict_to_domain": "Non Profit",
+ "search_fields": "hermosa_id,full_name",
+ "show_name_in_global_search": 1,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "track_changes": 1
+}
