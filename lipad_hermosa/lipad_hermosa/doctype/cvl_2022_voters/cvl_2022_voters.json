@@ -1,5 +1,6 @@
 {
  "actions": [],
+ "allow_import": 1,
  "allow_rename": 1,
  "autoname": "format:{full_name} {prcnt}",
  "creation": "2022-02-01 01:17:14.573069",
@@ -8,6 +9,7 @@
  "engine": "InnoDB",
  "field_order": [
   "member_image",
+  "qr",
   "did_not_vote",
   "column_break_3",
   "kaina",
@@ -52,7 +54,8 @@
   "rgt",
   "is_group",
   "old_parent",
-  "parent_cvl_2022_voters"
+  "parent_cvl_2022_voters",
+  "delete_"
  ],
  "fields": [
   {
@@ -76,7 +79,6 @@
    "default": "0",
    "fieldname": "kaina",
    "fieldtype": "Check",
-   "in_standard_filter": 1,
    "label": "Ka-ina"
   },
   {
@@ -117,27 +119,25 @@
    "fieldname": "full_name",
    "fieldtype": "Data",
    "in_global_search": 1,
+   "in_standard_filter": 1,
    "label": "Full Name"
   },
   {
    "allow_on_submit": 1,
    "fieldname": "first_name",
    "fieldtype": "Data",
-   "in_standard_filter": 1,
    "label": "First Name"
   },
   {
    "allow_on_submit": 1,
    "fieldname": "middle_name",
    "fieldtype": "Data",
-   "in_standard_filter": 1,
    "label": "Middle Name"
   },
   {
    "allow_on_submit": 1,
    "fieldname": "last_name",
    "fieldtype": "Data",
-   "in_standard_filter": 1,
    "label": "Last Name"
   },
   {
@@ -212,7 +212,6 @@
    "default": "0",
    "fieldname": "leader",
    "fieldtype": "Check",
-   "in_standard_filter": 1,
    "label": "LEADER",
    "read_only": 1
   },
@@ -225,7 +224,6 @@
    "default": "0",
    "fieldname": "coordinator",
    "fieldtype": "Check",
-   "in_standard_filter": 1,
    "label": "COORDINATOR",
    "read_only": 1
   },
@@ -238,7 +236,6 @@
    "default": "0",
    "fieldname": "lead_coor",
    "fieldtype": "Check",
-   "in_standard_filter": 1,
    "label": "LEAD COOR"
   },
   {
@@ -258,7 +255,6 @@
    "default": "0",
    "fieldname": "id_printed",
    "fieldtype": "Check",
-   "in_standard_filter": 1,
    "label": "ID Printed",
    "read_only": 1
   },
@@ -267,7 +263,6 @@
    "default": "0",
    "fieldname": "willing",
    "fieldtype": "Check",
-   "in_standard_filter": 1,
    "label": "Willing",
    "read_only": 1
   },
@@ -280,7 +275,6 @@
    "default": "0",
    "fieldname": "voted",
    "fieldtype": "Check",
-   "in_standard_filter": 1,
    "label": "Voted",
    "read_only": 1
   },
@@ -289,7 +283,6 @@
    "default": "0",
    "fieldname": "delivered",
    "fieldtype": "Check",
-   "in_standard_filter": 1,
    "label": "Delivered",
    "read_only": 1
   },
@@ -350,6 +343,18 @@
    "fieldtype": "Link",
    "label": "Parent CVL 2022 Voters",
    "options": "CVL 2022 Voters"
+  },
+  {
+   "fieldname": "qr",
+   "fieldtype": "Data",
+   "label": "QR",
+   "read_only": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "delete_",
+   "fieldtype": "Check",
+   "label": "Delete_"
   }
  ],
  "image_field": "member_image",
@@ -358,15 +363,16 @@
  "is_tree": 1,
  "links": [
   {
-   "group": "hermosa",
+   "group": "Orani",
    "link_doctype": "Hermosa Support 2022",
    "link_fieldname": "cvl"
   }
  ],
- "modified": "2022-03-20 19:39:23.092926",
+ "modified": "2025-04-30 11:11:11.072900",
  "modified_by": "Administrator",
  "module": "Lipad Hermosa",
  "name": "CVL 2022 Voters",
+ "naming_rule": "Expression",
  "nsm_parent_field": "parent_cvl_2022_voters",
  "owner": "Administrator",
  "permissions": [
@@ -399,6 +405,7 @@
    "write": 1
   },
   {
+   "delete": 1,
    "email": 1,
    "export": 1,
    "print": 1,
@@ -411,5 +418,8 @@
  ],
  "sort_field": "modified",
  "sort_order": "DESC",
- "track_changes": 1
+ "states": [],
+ "track_changes": 1,
+ "track_seen": 1,
+ "track_views": 1
 }

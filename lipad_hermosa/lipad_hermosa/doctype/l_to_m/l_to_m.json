@@ -14,7 +14,8 @@
   "precnt",
   "brgy",
   "dob",
-  "cluster"
+  "cluster",
+  "religion"
  ],
  "fields": [
   {
@@ -86,12 +87,21 @@
    "fieldtype": "Data",
    "label": "CLUSTER",
    "read_only": 1
+  },
+  {
+   "default": "Not Indicated",
+   "fieldname": "religion",
+   "fieldtype": "Link",
+   "in_list_view": 1,
+   "label": "Religion",
+   "options": "Religion",
+   "reqd": 1
   }
  ],
  "index_web_pages_for_search": 1,
  "istable": 1,
  "links": [],
- "modified": "2022-02-21 15:23:21.396548",
+ "modified": "2025-03-20 13:36:36.243502",
  "modified_by": "Administrator",
  "module": "Lipad Hermosa",
  "name": "L TO M",
@@ -99,5 +109,6 @@
  "permissions": [],
  "sort_field": "modified",
  "sort_order": "DESC",
+ "states": [],
  "track_changes": 1
 }

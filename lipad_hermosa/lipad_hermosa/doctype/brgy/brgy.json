@@ -1,12 +1,17 @@
 {
  "actions": [],
+ "allow_import": 1,
  "autoname": "format:{barangay}",
  "creation": "2021-10-31 11:44:06.358120",
  "doctype": "DocType",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
-  "barangay"
+  "barangay",
+  "voting_population",
+  "target_60",
+  "target_70",
+  "votes"
  ],
  "fields": [
   {
@@ -16,14 +21,35 @@
    "label": "Barangay",
    "reqd": 1,
    "unique": 1
+  },
+  {
+   "fieldname": "voting_population",
+   "fieldtype": "Int",
+   "label": "Voting Population"
+  },
+  {
+   "fieldname": "target_60",
+   "fieldtype": "Int",
+   "label": "Target 60"
+  },
+  {
+   "fieldname": "target_70",
+   "fieldtype": "Int",
+   "label": "Target 70"
+  },
+  {
+   "fieldname": "votes",
+   "fieldtype": "Int",
+   "label": "Votes"
   }
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2022-02-18 10:44:31.268352",
+ "modified": "2025-05-07 08:39:42.639020",
  "modified_by": "Administrator",
  "module": "Lipad Hermosa",
  "name": "Brgy",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
@@ -104,5 +130,7 @@
  ],
  "sort_field": "modified",
  "sort_order": "DESC",
- "track_changes": 1
+ "states": [],
+ "track_changes": 1,
+ "track_views": 1
 }

@@ -1,24 +1,33 @@
 {
  "actions": [],
+ "allow_import": 1,
  "autoname": "format:LH-HS-{YYYY}-{####}",
  "creation": "2021-12-18 02:41:58.971316",
  "doctype": "DocType",
  "editable_grid": 1,
  "engine": "InnoDB",
  "field_order": [
+  "image_member",
   "member_image",
+  "full_name",
+  "section_break_r2nev",
+  "column_break_3",
+  "delivered",
+  "no_id",
+  "leader_to_member",
+  "1st_batch_signed",
   "paid",
   "did_not_vote",
-  "column_break_3",
   "kaina",
+  "1st_batch_did_not_signed",
   "senior",
   "lgbtq",
   "column_break_7",
   "ka_ina_solo_parent",
   "section_break_5",
+  "printing_id",
   "cvl",
   "dob",
-  "full_name",
   "first_name",
   "middle_name",
   "last_name",
@@ -44,16 +53,17 @@
   "willing",
   "column_break_20",
   "voted",
-  "delivered",
   "column_break_25",
   "category",
   "lead_cordinator_child",
   "cordinator_child",
   "leader_child",
-  "amended_from"
+  "amended_from",
+  "2025_print_1"
  ],
  "fields": [
   {
+   "allow_on_submit": 1,
    "fieldname": "member_image",
    "fieldtype": "Attach Image",
    "ignore_user_permissions": 1,
@@ -65,12 +75,14 @@
    "fetch_from": "cvl.did_not_vote",
    "fieldname": "did_not_vote",
    "fieldtype": "Check",
+   "hidden": 1,
    "label": "Did not Vote",
    "read_only": 1
   },
   {
    "fieldname": "column_break_3",
-   "fieldtype": "Column Break"
+   "fieldtype": "Column Break",
+   "hidden": 1
   },
   {
    "allow_on_submit": 1,
@@ -78,6 +90,7 @@
    "fetch_from": "cvl.kaina",
    "fieldname": "kaina",
    "fieldtype": "Check",
+   "hidden": 1,
    "label": "Ka-ina",
    "read_only": 1
   },
@@ -86,6 +99,7 @@
    "default": "0",
    "fieldname": "senior",
    "fieldtype": "Check",
+   "hidden": 1,
    "label": "Senior",
    "read_only": 1
   },
@@ -94,12 +108,14 @@
    "default": "0",
    "fieldname": "lgbtq",
    "fieldtype": "Check",
+   "hidden": 1,
    "label": "LGBTQ",
    "read_only": 1
   },
   {
    "fieldname": "column_break_7",
    "fieldtype": "Column Break",
+   "hidden": 1,
    "read_only": 1
   },
   {
@@ -107,12 +123,15 @@
    "default": "0",
    "fieldname": "ka_ina_solo_parent",
    "fieldtype": "Check",
+   "hidden": 1,
    "label": "Ka ina (Solo Parent)",
    "read_only": 1
   },
   {
+   "collapsible": 1,
    "fieldname": "section_break_5",
-   "fieldtype": "Section Break"
+   "fieldtype": "Section Break",
+   "hidden": 1
   },
   {
    "fieldname": "dob",
@@ -149,8 +168,7 @@
    "fetch_from": "cvl.last_name",
    "fieldname": "last_name",
    "fieldtype": "Data",
-   "label": "Last Name",
-   "read_only": 1
+   "label": "Last Name"
   },
   {
    "fieldname": "cvlid",
@@ -167,8 +185,7 @@
    "fieldtype": "Link",
    "in_standard_filter": 1,
    "label": "BRGY",
-   "options": "Brgy",
-   "read_only": 1
+   "options": "Brgy"
   },
   {
    "fetch_from": "cvl.prcnt",
@@ -190,8 +207,7 @@
    "fieldtype": "Link",
    "in_standard_filter": 1,
    "label": "LEAD",
-   "options": "Leader 2022",
-   "read_only": 1
+   "options": "Leader 2022"
   },
   {
    "allow_on_submit": 1,
@@ -199,8 +215,7 @@
    "fieldtype": "Link",
    "in_standard_filter": 1,
    "label": "COOR",
-   "options": "Coordinator 2022",
-   "read_only": 1
+   "options": "Coordinator 2022"
   },
   {
    "allow_on_submit": 1,
@@ -210,12 +225,13 @@
    "fieldtype": "Link",
    "in_standard_filter": 1,
    "label": "Lead Coordinator",
-   "options": "Lead Coordinator",
-   "read_only": 1
+   "options": "Lead Coordinator"
   },
   {
+   "collapsible": 1,
    "fieldname": "details_section",
    "fieldtype": "Section Break",
+   "hidden": 1,
    "label": "DETAILS",
    "read_only": 1
   },
@@ -224,8 +240,8 @@
    "default": "0",
    "fieldname": "member",
    "fieldtype": "Check",
-   "label": "MEMBER",
-   "read_only": 1
+   "in_standard_filter": 1,
+   "label": "MEMBER"
   },
   {
    "fieldname": "column_break_14",
@@ -236,8 +252,8 @@
    "default": "0",
    "fieldname": "leader",
    "fieldtype": "Check",
-   "label": "LEADER",
-   "read_only": 1
+   "in_standard_filter": 1,
+   "label": "LEADER"
   },
   {
    "fieldname": "column_break_16",
@@ -248,8 +264,8 @@
    "default": "0",
    "fieldname": "coordinator",
    "fieldtype": "Check",
-   "label": "COORDINATOR",
-   "read_only": 1
+   "in_standard_filter": 1,
+   "label": "COORDINATOR"
   },
   {
    "fieldname": "column_break_29",
@@ -260,6 +276,7 @@
    "default": "0",
    "fieldname": "lead_coor",
    "fieldtype": "Check",
+   "in_standard_filter": 1,
    "label": "LEAD COOR"
   },
   {
@@ -272,6 +289,7 @@
   {
    "fieldname": "workflow_section",
    "fieldtype": "Section Break",
+   "hidden": 1,
    "label": "WORKFLOW"
   },
   {
@@ -287,8 +305,7 @@
    "default": "0",
    "fieldname": "willing",
    "fieldtype": "Check",
-   "label": "Willing",
-   "read_only": 1
+   "label": "Willing"
   },
   {
    "fieldname": "column_break_20",
@@ -307,8 +324,7 @@
    "default": "0",
    "fieldname": "delivered",
    "fieldtype": "Check",
-   "label": "Delivered",
-   "read_only": 1
+   "label": "Delivered"
   },
   {
    "fieldname": "column_break_25",
@@ -362,17 +378,68 @@
    "default": "0",
    "fieldname": "paid",
    "fieldtype": "Check",
+   "hidden": 1,
    "label": "Paid"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "2025_print_1",
+   "fieldtype": "Check",
+   "label": "2025 Print 1"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "1st_batch_signed",
+   "fieldtype": "Check",
+   "label": "1st Batch Signed"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "1st_batch_did_not_signed",
+   "fieldtype": "Check",
+   "label": "1st Batch Did not signed"
+  },
+  {
+   "default": "0",
+   "fieldname": "leader_to_member",
+   "fieldtype": "Check",
+   "label": "Leader to Member"
+  },
+  {
+   "default": "0",
+   "fieldname": "printing_id",
+   "fieldtype": "Check",
+   "label": "Printing ID"
+  },
+  {
+   "default": "0",
+   "fieldname": "no_id",
+   "fieldtype": "Check",
+   "label": "no ID "
+  },
+  {
+   "fieldname": "image_member",
+   "fieldtype": "Image",
+   "label": "Image Member",
+   "options": "member_image"
+  },
+  {
+   "fieldname": "section_break_r2nev",
+   "fieldtype": "Section Break",
+   "hidden": 1
   }
  ],
  "image_field": "member_image",
  "index_web_pages_for_search": 1,
- "is_submittable": 1,
  "links": [],
- "modified": "2022-03-19 13:25:35.799010",
+ "modified": "2025-05-09 19:54:54.249220",
  "modified_by": "Administrator",
  "module": "Lipad Hermosa",
  "name": "Hermosa Support 2022",
+ "naming_rule": "Expression",
  "nsm_parent_field": "parent_lipad_hermosa_cvl",
  "owner": "Administrator",
  "permissions": [
@@ -385,8 +452,8 @@
    "read": 1,
    "report": 1,
    "role": "System Manager",
+   "select": 1,
    "share": 1,
-   "submit": 1,
    "write": 1
   },
   {
@@ -415,7 +482,6 @@
    "report": 1,
    "role": "HQ",
    "share": 1,
-   "submit": 1,
    "write": 1
   },
   {
@@ -446,10 +512,21 @@
    "role": "BRGY",
    "share": 1,
    "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "share": 1,
+   "write": 1
   }
  ],
  "sort_field": "modified",
  "sort_order": "DESC",
+ "states": [],
  "title_field": "full_name",
  "track_changes": 1
 }

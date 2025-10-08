@@ -1,8 +1,7 @@
-# Copyright (c) 2022, Anthony Emmanuel and contributors
-# For license information, please see license.txt
-
-# import frappe
+import frappe
 from frappe.model.document import Document
 
 class Brgy(Document):
-	pass
+    def refresh(self):
+        # Increment the view count
+        self.db_set("votes", (self.votes or 0) + 1, update_modified=False)

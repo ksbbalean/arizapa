@@ -1,0 +1,78 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "field:toda",
+ "creation": "2024-05-15 21:19:55.977757",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "toda",
+  "brgy",
+  "president",
+  "members"
+ ],
+ "fields": [
+  {
+   "fieldname": "toda",
+   "fieldtype": "Data",
+   "label": "TODA",
+   "unique": 1
+  },
+  {
+   "fieldname": "brgy",
+   "fieldtype": "Link",
+   "label": "BRGY",
+   "options": "Brgy"
+  },
+  {
+   "fieldname": "president",
+   "fieldtype": "Data",
+   "label": "President"
+  },
+  {
+   "fieldname": "members",
+   "fieldtype": "Int",
+   "label": "Members"
+  }
+ ],
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2024-05-15 21:20:45.377793",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "TODA",
+ "name_case": "UPPER CASE",
+ "naming_rule": "By fieldname",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HQ",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

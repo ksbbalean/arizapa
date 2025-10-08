@@ -23,7 +23,9 @@
   "column_break_9",
   "leader",
   "lead_cordinator_child",
-  "amended_from"
+  "amended_from",
+  "printed",
+  "memo"
  ],
  "fields": [
   {
@@ -74,6 +76,7 @@
    "read_only": 1
   },
   {
+   "fetch_from": "cvl.prcnt",
    "fieldname": "precnt",
    "fieldtype": "Link",
    "in_standard_filter": 1,
@@ -131,6 +134,18 @@
    "label": "CVL",
    "options": "CVL 2022 Voters",
    "reqd": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "printed",
+   "fieldtype": "Check",
+   "label": "printed"
+  },
+  {
+   "default": "0",
+   "fieldname": "memo",
+   "fieldtype": "Check",
+   "label": "memo"
   }
  ],
  "index_web_pages_for_search": 1,
@@ -146,10 +161,11 @@
    "link_fieldname": "coordinator"
   }
  ],
- "modified": "2022-03-14 17:57:52.441102",
+ "modified": "2025-04-10 19:09:09.430233",
  "modified_by": "Administrator",
  "module": "Lipad Hermosa",
  "name": "Coordinator 2022",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
@@ -203,6 +219,7 @@
  ],
  "sort_field": "lead_coordinator",
  "sort_order": "DESC",
+ "states": [],
  "title_field": "full_name",
  "track_changes": 1,
  "track_seen": 1,

@@ -1,0 +1,296 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "autoname": "format:VFR-{YYYY}-{####}",
+ "creation": "2024-07-14 13:36:57.412398",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "member_image",
+  "section_break_5",
+  "cvl",
+  "dob",
+  "not_in_2025",
+  "full_name",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "column_break_6",
+  "brgy",
+  "coor",
+  "lead",
+  "lead_coordinator",
+  "details_section",
+  "member",
+  "column_break_14",
+  "leader",
+  "column_break_16",
+  "coordinator",
+  "column_break_29",
+  "lead_coor",
+  "amended_from",
+  "free",
+  "app_number"
+ ],
+ "fields": [
+  {
+   "allow_on_submit": 1,
+   "fieldname": "member_image",
+   "fieldtype": "Attach Image",
+   "ignore_user_permissions": 1,
+   "label": "Member Image"
+  },
+  {
+   "fieldname": "section_break_5",
+   "fieldtype": "Section Break"
+  },
+  {
+   "fieldname": "cvl",
+   "fieldtype": "Link",
+   "hidden": 1,
+   "in_list_view": 1,
+   "label": "CVL",
+   "options": "CVL 2022 Voters"
+  },
+  {
+   "fieldname": "dob",
+   "fieldtype": "Date",
+   "label": "DOB",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "in_global_search": 1,
+   "label": "Full Name"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "Middle Name",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "column_break_6",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "brgy",
+   "fieldtype": "Link",
+   "in_standard_filter": 1,
+   "label": "BRGY",
+   "options": "Brgy"
+  },
+  {
+   "allow_on_submit": 1,
+   "fieldname": "coor",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "COOR"
+  },
+  {
+   "allow_on_submit": 1,
+   "fetch_from": "coor.lead_coordinator",
+   "fetch_if_empty": 1,
+   "fieldname": "lead_coordinator",
+   "fieldtype": "Data",
+   "in_standard_filter": 1,
+   "label": "Lead Coordinator"
+  },
+  {
+   "fieldname": "details_section",
+   "fieldtype": "Section Break",
+   "label": "DETAILS",
+   "read_only": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "member",
+   "fieldtype": "Check",
+   "label": "MEMBER"
+  },
+  {
+   "fieldname": "column_break_14",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "leader",
+   "fieldtype": "Check",
+   "label": "LEADER"
+  },
+  {
+   "fieldname": "column_break_16",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "coordinator",
+   "fieldtype": "Check",
+   "label": "COORDINATOR"
+  },
+  {
+   "fieldname": "column_break_29",
+   "fieldtype": "Column Break"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "lead_coor",
+   "fieldtype": "Check",
+   "label": "LEAD COOR"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Orani for Verfication",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "free",
+   "fieldtype": "Check",
+   "in_standard_filter": 1,
+   "label": "Free"
+  },
+  {
+   "fieldname": "lead",
+   "fieldtype": "Data",
+   "label": "LEAD"
+  },
+  {
+   "fieldname": "app_number",
+   "fieldtype": "Data",
+   "label": "App Number",
+   "reqd": 1,
+   "unique": 1
+  },
+  {
+   "default": "0",
+   "fieldname": "not_in_2025",
+   "fieldtype": "Check",
+   "label": "Not in 2025"
+  }
+ ],
+ "image_field": "member_image",
+ "index_web_pages_for_search": 1,
+ "links": [],
+ "modified": "2025-04-10 18:57:28.240203",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "VFR",
+ "naming_rule": "Expression",
+ "nsm_parent_field": "parent_lipad_hermosa_cvl",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "read": 1,
+   "role": "Leader",
+   "write": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "Coordinator",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HQ",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "AJI",
+   "share": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "OPS",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "BRGY",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "All",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "title_field": "full_name",
+ "track_changes": 1
+}

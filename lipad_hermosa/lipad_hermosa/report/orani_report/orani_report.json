@@ -1,0 +1,37 @@
+{
+ "add_total_row": 1,
+ "columns": [],
+ "creation": "2024-04-29 15:03:25.254901",
+ "disable_prepared_report": 0,
+ "disabled": 0,
+ "docstatus": 0,
+ "doctype": "Report",
+ "filters": [],
+ "idx": 0,
+ "is_standard": "Yes",
+ "json": "{\"filters\":[],\"fields\":[[\"lead_coordinator\",\"Hermosa Support 2022\"],[\"_aggregate_column\",\"Hermosa Support 2022\"]],\"order_by\":\"`tabHermosa Support 2022`.`modified` desc\",\"add_totals_row\":0,\"page_length\":20,\"column_widths\":{\"lead_coordinator\":120,\"_aggregate_column\":200},\"group_by\":{\"group_by\":\"`tabHermosa Support 2022`.`lead_coordinator`\",\"aggregate_function\":\"count\"}}",
+ "modified": "2024-08-09 16:45:10.417623",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "Orani Report",
+ "owner": "Administrator",
+ "prepared_report": 0,
+ "query": "SELECT\r\n    hs.brgy AS BRGY,\r\n    COUNT(hs.full_name) AS Supporter_Count,\r\n    COUNT(CASE WHEN hs.member_image IS NOT NULL THEN 1 END) AS Image_Count,\r\n    COUNT(CASE WHEN hs.member_image IS NOT NULL AND hs.member = TRUE THEN 1 END) AS Member_Image,\r\n    COALESCE(b.target_60, 0) AS Target\r\nFROM\r\n    `tabHermosa Support 2022` hs\r\nLEFT JOIN\r\n    `tabBrgy` b ON hs.brgy = b.barangay\r\nGROUP BY \r\n    hs.brgy\r\nORDER BY\r\n    hs.brgy ASC;\r\n",
+ "ref_doctype": "Hermosa Support 2022",
+ "report_name": "Orani Report",
+ "report_type": "Query Report",
+ "roles": [
+  {
+   "role": "System Manager"
+  },
+  {
+   "role": "Leader"
+  },
+  {
+   "role": "Coordinator"
+  },
+  {
+   "role": "HQ"
+  }
+ ]
+}

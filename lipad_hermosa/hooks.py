@@ -180,3 +180,8 @@ user_data_fields = [
 # ]
 
 fixtures = ['Workflow']
+
+webform_include_js = {
+    "hermosa-support-deliver": "public/js/hermosa_support_deliver.js"
+}
+

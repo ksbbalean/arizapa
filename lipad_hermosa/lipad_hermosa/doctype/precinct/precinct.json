@@ -1,5 +1,6 @@
 {
  "actions": [],
+ "allow_import": 1,
  "autoname": "format:{precinct_number}",
  "creation": "2021-10-31 11:43:37.108577",
  "doctype": "DocType",
@@ -23,10 +24,11 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2022-02-18 10:45:35.222587",
+ "modified": "2024-07-08 12:36:41.475059",
  "modified_by": "Administrator",
  "module": "Lipad Hermosa",
  "name": "Precinct",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
@@ -67,9 +69,19 @@
    "report": 1,
    "role": "OPS",
    "share": 1
+  },
+  {
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HQ",
+   "share": 1
   }
  ],
  "sort_field": "modified",
  "sort_order": "DESC",
+ "states": [],
  "track_changes": 1
 }

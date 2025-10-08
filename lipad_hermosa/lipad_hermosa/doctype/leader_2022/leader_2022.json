@@ -24,7 +24,8 @@
   "lead_coordinator",
   "column_break_9",
   "member",
-  "cordinator_child"
+  "cordinator_child",
+  "memo"
  ],
  "fields": [
   {
@@ -61,18 +62,19 @@
   },
   {
    "fieldname": "cvl_id",
-   "fieldtype": "Data",
+   "fieldtype": "Link",
    "in_standard_filter": 1,
    "label": "CVL ID",
+   "options": "CVL 2022 Voters",
    "read_only": 1
   },
   {
+   "fetch_if_empty": 1,
    "fieldname": "brgy",
    "fieldtype": "Link",
    "in_standard_filter": 1,
    "label": "BRGY",
-   "options": "Brgy",
-   "read_only": 1
+   "options": "Brgy"
   },
   {
    "fieldname": "precnt",
@@ -105,7 +107,6 @@
   {
    "fieldname": "lead_coordinator",
    "fieldtype": "Link",
-   "hidden": 1,
    "label": "Lead Coordinator",
    "options": "Lead Coordinator"
   },
@@ -132,10 +133,9 @@
   },
   {
    "fieldname": "cvl",
-   "fieldtype": "Link",
+   "fieldtype": "Data",
    "in_list_view": 1,
    "label": "CVL",
-   "options": "CVL 2022 Voters",
    "reqd": 1
   },
   {
@@ -143,6 +143,12 @@
    "fieldname": "printed",
    "fieldtype": "Check",
    "label": "Printed"
+  },
+  {
+   "default": "0",
+   "fieldname": "memo",
+   "fieldtype": "Check",
+   "label": "memo"
   }
  ],
  "index_web_pages_for_search": 1,
@@ -153,10 +159,11 @@
    "link_fieldname": "leader"
   }
  ],
- "modified": "2022-03-14 17:58:50.252630",
+ "modified": "2025-04-10 19:08:29.626375",
  "modified_by": "Administrator",
  "module": "Lipad Hermosa",
  "name": "Leader 2022",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
@@ -211,6 +218,7 @@
  ],
  "sort_field": "coordinator",
  "sort_order": "DESC",
+ "states": [],
  "title_field": "full_name",
  "track_changes": 1
 }

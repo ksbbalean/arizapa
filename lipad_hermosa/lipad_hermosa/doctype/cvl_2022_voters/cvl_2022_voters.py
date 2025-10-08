@@ -1,8 +1,9 @@
-# Copyright (c) 2022, Anthony Emmanuel and contributors
-# For license information, please see license.txt
+# cvl_2022_voters.py
 
-# import frappe
-from frappe.utils.nestedset import NestedSet
+import frappe
+from frappe.model.document import Document
 
-class CVL2022Voters(NestedSet):
-	pass
+class CVL2022Voters(Document):
+    def on_trash(self):
+        # Skip the cleanup logic to prevent any errors during deletion
+        pass

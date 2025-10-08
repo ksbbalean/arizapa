@@ -1,0 +1,139 @@
+{
+ "actions": [],
+ "allow_import": 1,
+ "allow_rename": 1,
+ "autoname": "format:{full_name}-{toda}",
+ "creation": "2024-05-15 20:41:23.965520",
+ "default_view": "List",
+ "doctype": "DocType",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "member_image",
+  "full_name",
+  "first_name",
+  "middle_name",
+  "last_name",
+  "beneficiary",
+  "coverage",
+  "premium",
+  "toda",
+  "contact_number",
+  "p",
+  "amended_from",
+  "is_printed"
+ ],
+ "fields": [
+  {
+   "fieldname": "full_name",
+   "fieldtype": "Data",
+   "label": "Full Name"
+  },
+  {
+   "fieldname": "first_name",
+   "fieldtype": "Data",
+   "label": "First Name"
+  },
+  {
+   "fieldname": "last_name",
+   "fieldtype": "Data",
+   "label": "Last Name"
+  },
+  {
+   "fieldname": "beneficiary",
+   "fieldtype": "Data",
+   "label": "Beneficiary"
+  },
+  {
+   "fieldname": "coverage",
+   "fieldtype": "Currency",
+   "label": "Coverage"
+  },
+  {
+   "fieldname": "premium",
+   "fieldtype": "Currency",
+   "label": "Premium"
+  },
+  {
+   "fieldname": "toda",
+   "fieldtype": "Link",
+   "label": "TODA",
+   "options": "TODA"
+  },
+  {
+   "fieldname": "member_image",
+   "fieldtype": "Attach Image",
+   "label": "member_image"
+  },
+  {
+   "fieldname": "contact_number",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Contact Number"
+  },
+  {
+   "fieldname": "middle_name",
+   "fieldtype": "Data",
+   "label": "MIddle Name"
+  },
+  {
+   "default": "0",
+   "fieldname": "p",
+   "fieldtype": "Check",
+   "label": "P"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Insurance",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "is_printed",
+   "fieldtype": "Data",
+   "label": "is printed"
+  }
+ ],
+ "image_field": "member_image",
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2024-06-05 12:14:15.482179",
+ "modified_by": "Administrator",
+ "module": "Lipad Hermosa",
+ "name": "Insurance",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "write": 1
+  },
+  {
+   "create": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "HQ",
+   "share": 1,
+   "write": 1
+  }
+ ],
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": []
+}

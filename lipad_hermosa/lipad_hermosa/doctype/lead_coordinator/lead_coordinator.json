@@ -69,6 +69,7 @@
    "fetch_from": "cvl.brgy",
    "fieldname": "brgy",
    "fieldtype": "Link",
+   "in_list_view": 1,
    "in_standard_filter": 1,
    "label": "BRGY",
    "options": "Brgy"
@@ -131,10 +132,11 @@
    "link_fieldname": "lead_coordinator"
   }
  ],
- "modified": "2022-02-15 14:19:07.279012",
+ "modified": "2025-04-10 19:08:49.982489",
  "modified_by": "Administrator",
  "module": "Lipad Hermosa",
  "name": "Lead Coordinator",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
@@ -186,8 +188,10 @@
    "write": 1
   }
  ],
+ "show_title_field_in_link": 1,
  "sort_field": "modified",
  "sort_order": "DESC",
+ "states": [],
  "title_field": "full_name",
  "track_changes": 1
 }

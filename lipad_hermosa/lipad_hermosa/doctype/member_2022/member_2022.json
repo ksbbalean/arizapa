@@ -114,10 +114,11 @@
  ],
  "index_web_pages_for_search": 1,
  "links": [],
- "modified": "2022-02-18 13:21:54.359033",
+ "modified": "2025-04-10 19:09:26.763996",
  "modified_by": "Administrator",
  "module": "Lipad Hermosa",
  "name": "Member 2022",
+ "naming_rule": "Expression",
  "owner": "Administrator",
  "permissions": [
   {
@@ -159,6 +160,7 @@
  ],
  "sort_field": "modified",
  "sort_order": "DESC",
+ "states": [],
  "title_field": "full_name",
  "track_changes": 1
 }
